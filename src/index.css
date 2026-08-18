@@ -1,0 +1,107 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial, Helvetica, sans-serif';
+
+ }  
+    html,
+body{
+  height: 100%;
+  width: 100%;
+
+}
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  background-color: black;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+gap: 30px;
+flex-wrap: wrap;
+}
+.card{
+
+  background-color: white;
+  width: 280px;
+  height: 300px;
+  border-radius: 30px;
+  padding: 30px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card.top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top img{
+  height: 40px;
+  border-radius: 50%;
+  border:1 px solid #dadada ;
+  padding: 2px;
+  width: 40px;
+}
+.top button{
+  margin-top: 17px;
+  position: absolute;
+top: 15px;
+right: 15px;
+gap: 3px;
+background-color:transparent ;
+color: #b1b1b1;;
+
+}
+.bottom{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid black;
+  padding-top: 10px;
+}
+.center h3{
+  font-size: 20px;
+  font-weight: 500;
+
+}
+.center h3 span{
+  font-size: 10px;
+  font-weight: 400;
+  color: #8b8b8b;
+}
+.center h2{
+  font-size: 23px;
+
+}
+.center .tag {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px
+
+}
+.center .tag h4{
+  font-size: 14px;
+  background-color: #dadada;
+  color: #111;
+  font-weight: 400;
+  padding: 3px 6px;
+}
+.bottom button{
+  background-color: black;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+border-radius: 5px;
+column-width: 600;
+}
+.bottom h3{
+  font-size: 17px;
+}.bottom p{
+  font-size: 12px;
+  color: #b1b1b1;
+}
